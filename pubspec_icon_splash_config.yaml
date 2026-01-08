@@ -1,0 +1,99 @@
+# FinTrack Icon & Splash Screen Configuration
+# Add this to your pubspec.yaml file
+
+# =============================================================================
+# ASSETS
+# =============================================================================
+flutter:
+  assets:
+    - assets/images/
+
+# =============================================================================
+# ICON & SPLASH SCREEN CONFIGURATION
+# =============================================================================
+
+# App Icon Configuration
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_icon.png"
+  
+  # Android Adaptive Icon
+  adaptive_icon_background: "#1976D2"  # Blue gradient color
+  adaptive_icon_foreground: "assets/images/app_icon.png"
+  
+  # iOS Configuration
+  remove_alpha_ios: true
+  
+  # Optional: Web
+  web:
+    generate: true
+    image_path: "assets/images/app_icon.png"
+    background_color: "#1976D2"
+    theme_color: "#1976D2"
+
+# Splash Screen Configuration
+flutter_native_splash:
+  # Background color (white)
+  color: "#FFFFFF"
+  
+  # Splash screen image (logo only, no text)
+  image: assets/images/splash_logo.png
+  
+  # Platforms
+  android: true
+  ios: true
+  web: false
+  
+  # Android 12+ specific configuration
+  android_12:
+    image: assets/images/splash_logo.png
+    color: "#FFFFFF"
+    icon_background_color: "#1976D2"
+    
+  # Optional: Branding image at bottom
+  # branding: assets/images/branding.png
+  # branding_mode: bottom
+  
+  # iOS specific
+  ios_content_mode: center
+  
+  # Fullscreen mode
+  fullscreen: true
+  
+  # Info.plist settings
+  info_plist_files:
+    - 'ios/Runner/Info.plist'
+
+# =============================================================================
+# DEV DEPENDENCIES (Add these)
+# =============================================================================
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_native_splash: ^2.3.10
+
+# =============================================================================
+# USAGE INSTRUCTIONS
+# =============================================================================
+# 
+# 1. Copy this configuration to your pubspec.yaml
+# 
+# 2. Create assets directory:
+#    mkdir -p assets/images
+# 
+# 3. Copy generated images:
+#    - app_icon.png (1024x1024) -> assets/images/app_icon.png
+#    - splash_logo.png (logo only) -> assets/images/splash_logo.png
+# 
+# 4. Run commands:
+#    flutter pub get
+#    flutter pub run flutter_launcher_icons
+#    flutter pub run flutter_native_splash:create
+# 
+# 5. Clean and rebuild:
+#    flutter clean
+#    flutter pub get
+#    flutter run
+# 
+# For detailed instructions, see ICON_SPLASH_SETUP.md
+# =============================================================================
